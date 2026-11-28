@@ -1,0 +1,36 @@
+[
+  {
+    "collectorKey": "12345678-1234-1234-1234-123456789012",
+    "modeSCode": "A1B2C3",
+    "callsign": "GOL1234",
+    "latitude": "-23.5505",
+    "longitude": "-46.6333",
+    "altitude": "35000",
+    "verticalVelocity": "0",
+    "horizontalVelocity": "450",
+    "groundTrackHeading": "270",
+    "timestamp": "1700000000000",
+    "timestampSent": "1700000000000",
+    "messageDataId": "8D40621D58C382D690C8AC2863A7",
+    "messageDataPositionEven": "8D40621D58C382D690C8AC2863A7",
+    "messageDataPositionOdd": "8D40621D58C382D690C8AC2863A7",
+    "messageDataVelocity": "8D40621D58C382D690C8AC2863A7"
+  },
+  {
+    "collectorKey": "12345678-1234-1234-1234-123456789012",
+    "modeSCode": "B2C3D4",
+    "callsign": "TAM4321",
+    "latitude": "-22.9068",
+    "longitude": "-43.1729",
+    "altitude": "32000",
+    "verticalVelocity": "-500",
+    "horizontalVelocity": "420",
+    "groundTrackHeading": "180",
+    "timestamp": "1700000000500",
+    "timestampSent": "1700000000500",
+    "messageDataId": "8D4840D620C382D690C8AC2863A7",
+    "messageDataPositionEven": "8D4840D620C382D690C8AC2863A7",
+    "messageDataPositionOdd": "8D4840D620C382D690C8AC2863A7",
+    "messageDataVelocity": "8D4840D620C382D690C8AC2863A7"
+  }
+]
